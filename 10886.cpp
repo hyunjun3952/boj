@@ -1,16 +1,10 @@
-#include <iostream>
+#include <cstdio>
 using namespace std;
-int main()
-{
-    ios::sync_with_stdio(false);
-    cin.tie(NULL);
-    int n,x; cin >> n;
-    int a = 0, b = 0;
-    for (int i=0; i<n; i++) {
-        cin >> x;
-        if (x == 1) a++;
-        else b++;
+int main() {
+    int n, x, c = 0;
+    scanf("%d", &n);
+    for (int i = 0; i < n; i++) {
+        scanf("%d", &x); if (x == 1) c++;
     }
-     cout << (a >= b ? "Junhee is not cute!" : "Junhee is cute!") << "\n";
-  }
+    printf("%s\n", c > n / 2 ? "Junhee is cute!" : "Junhee is not cute!");
 }
